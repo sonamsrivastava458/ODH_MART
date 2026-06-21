@@ -1,0 +1,180 @@
+@font-face {
+  font-family: 'MorebiRounded';
+  src: url('./assets/fonts/fontawesome/MorebiRounded-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.navbar{
+    height:85px;
+    background:#000;
+    border-bottom:2px solid #d4af37;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 40px;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+/* LEFT */
+
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    min-width:220px;
+}
+
+.nav-logo{
+    height:55px;
+    width:auto;
+    object-fit:contain;
+}
+
+.brand-name{
+    color:#d4af37;
+    font-size:18px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+/* CENTER */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:32px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#d4af37;
+}
+
+/* RIGHT */
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+/* SEARCH */
+
+.search-box{
+    width:250px;
+    height:35px;
+
+    border:2px solid #d4af37;
+    border-radius:30px;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 15px;
+
+    background:#000;
+}
+
+.search-icon{
+    color:#d4af37;
+    margin-right:10px;
+}
+
+.search-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:white;
+    font-size:14px;
+}
+
+.search-box input::placeholder{
+    color:#ccc;
+}
+
+/* HAMBURGER */
+
+.menu-btn{
+    background:none;
+    border:none;
+    color:#d4af37;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.menu-wrapper{
+    position:relative;
+}
+
+.dropdown-menu{
+    position:absolute;
+    right:0;
+    top:55px;
+
+    width:180px;
+
+    background:#111;
+    border:1px solid #d4af37;
+    border-radius:10px;
+
+    overflow:hidden;
+}
+
+.menu-item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    padding:14px;
+
+    color:white;
+    cursor:pointer;
+}
+
+.menu-item:hover{
+    background:#d4af37;
+    color:black;
+}
+
+.nav-logo{
+    width:150px;
+    height:150px;
+    object-fit:contain;
+    padding-top:28px;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    min-width:220px;
+}
+
+.brand-text{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    margin-left:-50px; /* logo ke close lane ke liye */
+    margin-top:50px;   /* logo ke niche-right align */
+}
+
+.brand-text span{
+    color:#d4af37;
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+    white-space:nowrap;
+}

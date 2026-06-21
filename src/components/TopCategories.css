@@ -1,0 +1,181 @@
+
+.category-heading{
+    text-align:center;
+    margin-bottom:35px;
+    background:#eeecec;
+    padding:25px 0;
+}
+
+.category-heading h2{
+    font-size:32px;
+    color:#222;
+}
+
+.category-heading p{
+    color:#777;
+    margin-top:8px;
+}
+
+.collection-section{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+    padding:40px 5%;
+    background:#d6d7db;
+}
+
+.see-more-btn{
+    margin-top:15px;
+    padding:10px 22px;
+    background:#d4a017;
+    color:#000;
+    border:none;
+    border-radius:6px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.see-more-btn:hover{
+    background:#b8890c;
+    color:#fff;
+}
+
+.collection-card h3{
+    margin-bottom:15px;
+    font-size:24px;
+    font-weight:600;
+    color:#d4a017;
+    text-align:center;
+}
+.collection-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+}
+
+.item img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.item span{
+    display:block;
+    margin-top:6px;
+    font-size:14px;
+    color:#444;
+}
+
+.collection-card a{
+    display:inline-block;
+    margin-top:15px;
+    color:#d4a017;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.collection-card a:hover{
+    color:#9e7b07;
+}
+
+@media(max-width:768px){
+
+    .collection-section{
+        grid-template-columns:1fr;
+    }
+
+    .category-heading h2{
+        font-size:26px;
+    }
+}
+
+/* COLOR FILTER */
+
+.color-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:10px 0;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.color-dot{
+    width:16px;
+    height:16px;
+    border-radius:50%;
+    border:1px solid #ccc;
+    display:inline-block;
+}
+
+.blue{
+    background:#1e88e5;
+}
+
+.pink{
+    background:#ff80ab;
+}
+
+.white{
+    background:#ffffff;
+}
+
+.black{
+    background:#212121;
+}
+
+.green{
+    background:#43a047;
+}
+
+.yellow{
+    background:#fdd835;
+}
+
+.multi{
+    background:linear-gradient(
+        45deg,
+        red,
+        orange,
+        yellow,
+        green,
+        blue,
+        indigo,
+        violet
+    );
+}
+
+.count{
+    color:#888;
+    font-size:13px;
+}
+
+.more-filter{
+    margin-top:12px;
+    color:#d4af37;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.more-filter:hover{
+    color:#b8890c;
+}
+
+.sidebar h3,
+.filter-group h4{
+    color:#d4af37;
+    font-weight:700;
+    letter-spacing:.5px;
+}
+
+.sidebar{
+    width:260px;
+    background:#fff;
+    padding:20px;
+    border-right:1px solid #ececec;
+    position:sticky;
+    top:90px;
+    height:max-content;
+}
